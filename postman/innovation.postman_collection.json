@@ -1,0 +1,15 @@
+{
+  "info": {
+    "name": "Innovation Biskra API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Health", "request": { "method": "GET", "url": "http://127.0.0.1:8000/api/auth/health" } },
+    { "name": "Register", "request": { "method": "POST", "header": [{"key":"Content-Type","value":"application/json"}], "body": {"mode":"raw","raw":"{\"email\":\"test@example.com\",\"password\":\"Test-2026\",\"firstName\":\"Test\",\"lastName\":\"User\"}"}, "url": "http://127.0.0.1:8000/api/auth/register" } },
+    { "name": "Login", "request": { "method": "POST", "header": [{"key":"Content-Type","value":"application/json"}], "body": {"mode":"raw","raw":"{\"email\":\"admin@innovation.test\",\"password\":\"Demo-2026-pass\"}"}, "url": "http://127.0.0.1:8000/api/auth/login" } },
+    { "name": "Me", "request": { "method": "GET", "header": [{"key":"Authorization","value":"Bearer {{token}}"}], "url": "http://127.0.0.1:8000/api/auth/me" } },
+    { "name": "Projects", "request": { "method": "GET", "header": [{"key":"Authorization","value":"Bearer {{token}}"}], "url": "http://127.0.0.1:8000/api/projects" } },
+    { "name": "Statistics", "request": { "method": "GET", "header": [{"key":"Authorization","value":"Bearer {{token}}"}], "url": "http://127.0.0.1:8000/api/statistics" } },
+    { "name": "Admin Projects", "request": { "method": "GET", "header": [{"key":"Authorization","value":"Bearer {{token}}"}], "url": "http://127.0.0.1:8000/api/admin/projects" } }
+  ]
+}
